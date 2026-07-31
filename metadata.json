@@ -1,0 +1,6 @@
+{
+  "name": "Nova Tax & Accounting",
+  "description": "Nowoczesne biuro rachunkowe i doradztwo podatkowe - serwis z kalkulatorem usług, weryfikatorem KSeF i terminarzem podatkowym.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

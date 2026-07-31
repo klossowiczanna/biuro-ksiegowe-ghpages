@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+<html lang="pl" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova Tax & Accounting | Nowoczesne Biuro Rachunkowe & Doradztwo Podatkowe</title>
+    <meta name="description" content="Biuro rachunkowe nowej generacji. Pełna księgowość, wsparcie KSeF, doradztwo podatkowe, kadry i płace. Oblicz koszt usług online.">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="Nova Tax & Accounting - Nowoczesna Księgowość dla Biznesu">
+    <meta property="og:description" content="Cyfrowe biuro rachunkowe z automatyzacją KSeF, kalkulatorem usług i dedykowanym księgowym.">
+    <meta property="og:type" content="website">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <link rel="stylesheet" href="styles.css?v=20260730_v3">
+</head>
+<body>
+
+    <!-- Tło dekoracyjne z akcentami świetlnymi -->
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+    <div class="bg-glow bg-glow-3"></div>
+
+    <!-- Pasek Nawigacyjny -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="brand-logo">
+                <div class="logo-icon">
+                    <i data-lucide="shield-check"></i>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-main">NOVA</span>
+                    <span class="logo-sub">TAX & ACCOUNTING</span>
+                </div>
+            </a>
+
+            <nav class="nav-links" id="nav-links">
+                <a href="#uslugi" class="nav-link"><i data-lucide="layers"></i> <span>Usługi</span></a>
+                <a href="#kalkulator" class="nav-link"><i data-lucide="calculator"></i> <span>Kalkulator</span></a>
+                <a href="#ksef" class="nav-link"><i data-lucide="file-check"></i> <span>Weryfikator KSeF</span></a>
+                <a href="#kalendarz" class="nav-link"><i data-lucide="calendar"></i> <span>Terminarz Podatkowy</span></a>
+                <a href="#o-nas" class="nav-link"><i data-lucide="award"></i> <span>O&nbsp;Nas</span></a>
+                <a href="#kontakt" class="nav-link"><i data-lucide="mail"></i> <span>Kontakt</span></a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Zmień motyw">
+                    <i data-lucide="sun" class="sun-icon"></i>
+                    <i data-lucide="moon" class="moon-icon"></i>
+                </button>
+                <a href="#kalkulator" class="btn btn-primary nav-btn">
+                    <span>Wyceń Księgowość</span>
+                    <i data-lucide="arrow-right"></i>
+                </a>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Otwórz menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Menu -->
+    <div class="mobile-menu-overlay" id="mobile-menu-overlay"></div>
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-header">
+            <div class="brand-logo">
+                <div class="logo-icon"><i data-lucide="shield-check"></i></div>
+                <span class="logo-main">NOVA</span>
+            </div>
+            <button class="mobile-close" id="mobile-close"><i data-lucide="x"></i></button>
+        </div>
+        <div class="mobile-menu-links">
+            <a href="#uslugi" class="mobile-link"><i data-lucide="layers"></i> Usługi</a>
+            <a href="#kalkulator" class="mobile-link"><i data-lucide="calculator"></i> Kalkulator Usług</a>
+            <a href="#ksef" class="mobile-link"><i data-lucide="file-check"></i> Test Gotowości KSeF</a>
+            <a href="#kalendarz" class="mobile-link"><i data-lucide="calendar"></i> Kalendarz Podatkowy</a>
+            <a href="#o-nas" class="mobile-link"><i data-lucide="award"></i> Dlaczego Nova</a>
+            <a href="#kontakt" class="mobile-link"><i data-lucide="mail"></i> Bezpłatna Konsultacja</a>
+        </div>
+        <div class="mobile-menu-footer">
+            <a href="tel:+48221234567" class="btn btn-outline full-width">
+                <i data-lucide="phone"></i> +48 22 123 45 67
+            </a>
+        </div>
+    </div>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge hero-badge">
+                        <span class="badge-dot"></span>
+                        <span>Nowa Era Księgowości dla Firm • Gotowość na KSeF 2026</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Księgowość Bez Stresu. <br>
+                        <span class="gradient-text">Zbudowana dla Twojego Wzrostu.</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        Połączyliśmy ekspercką wiedzę doradców podatkowych z cyfrową wygodą 24/7. Dedykowany księgowy, bezpieczny portal klienta i automatyzacja KSeF dla jednoosobowych firm i spółek.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#kalkulator" class="btn btn-primary btn-lg">
+                            <i data-lucide="calculator"></i>
+                            <span>Oblicz Koszt Księgowości</span>
+                        </a>
+                        <a href="#kontakt" class="btn btn-glass btn-lg">
+                            <i data-lucide="phone-call"></i>
+                            <span>Darmowa Konsultacja (15 min)</span>
+                        </a>
+                    </div>
+                    <div class="hero-trust">
+                        <div class="trust-avatars">
+                            <div class="avatar">JD</div>
+                            <div class="avatar">MK</div>
+                            <div class="avatar">AS</div>
+                            <div class="avatar avatar-plus">+350</div>
+                        </div>
+                        <div class="trust-text">
+                            <div class="stars">
+                                <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+                            </div>
+                            <span>Zaufało nam ponad <strong>350+ zadowolonych firm</strong> w całej Polsce</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="hero-card main-glass-card">
+                        <div class="card-header-bar">
+                            <div class="status-indicator">
+                                <span class="pulse-dot"></span>
+                                <span>System Księgowy Online • Live Status</span>
+                            </div>
+                            <span class="shield-badge"><i data-lucide="lock"></i> Szyfrowanie 256-bit</span>
+                        </div>
+
+                        <div class="metric-grid">
+                            <div class="metric-card">
+                                <div class="metric-icon icon-cyan"><i data-lucide="trending-up"></i></div>
+                                <div class="metric-info">
+                                    <span class="metric-label">Zabezpieczony Kapitał</span>
+                                    <span class="metric-value">14.8M PLN</span>
+                                    <span class="metric-change positive"><i data-lucide="arrow-up-right"></i> +24% r/r</span>
+                                </div>
+                            </div>
+                            <div class="metric-card">
+                                <div class="metric-icon icon-gold"><i data-lucide="file-check"></i></div>
+                                <div class="metric-info">
+                                    <span class="metric-label">Przetworzone Faktury</span>
+                                    <span class="metric-value">48 290+</span>
+                                    <span class="metric-change">KSeF Ready</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Mini wykres podglądowy -->
+                        <div class="visual-chart-box">
+                            <div class="chart-header">
+                                <span>Optymalizacja Podatkowa (Zaoszczędzono)</span>
+                                <span class="chart-tag">Średnio -18% PIT/CIT</span>
+                            </div>
+                            <div class="chart-bars">
+                                <div class="bar-group">
+                                    <div class="bar bar-old" style="height: 70%;" title="Tradycyjne rozliczenie"></div>
+                                    <div class="bar bar-new" style="height: 42%;" title="Optymalizacja Nova"></div>
+                                    <span class="bar-label">Q1</span>
+                                </div>
+                                <div class="bar-group">
+                                    <div class="bar bar-old" style="height: 85%;" title="Tradycyjne rozliczenie"></div>
+                                    <div class="bar bar-new" style="height: 50%;" title="Optymalizacja Nova"></div>
+                                    <span class="bar-label">Q2</span>
+                                </div>
+                                <div class="bar-group">
+                                    <div class="bar bar-old" style="height: 90%;" title="Tradycyjne rozliczenie"></div>
+                                    <div class="bar bar-new" style="height: 58%;" title="Optymalizacja Nova"></div>
+                                    <span class="bar-label">Q3</span>
+                                </div>
+                                <div class="bar-group">
+                                    <div class="bar bar-old" style="height: 95%;" title="Tradycyjne rozliczenie"></div>
+                                    <div class="bar bar-new" style="height: 60%;" title="Optymalizacja Nova"></div>
+                                    <span class="bar-label">Q4</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="card-footer-info">
+                            <div class="advisor-pill">
+                                <div class="advisor-img">KP</div>
+                                <div class="advisor-meta">
+                                    <span class="advisor-name">mgr Katarzyna Podgórska</span>
+                                    <span class="advisor-role">Certyfikowany Doradca Podatkowy (nr 14209)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- STATS BANNER -->
+        <section class="stats-section">
+            <div class="container grid-stats">
+                <div class="stat-item">
+                    <div class="stat-number" data-val="99.8" data-suffix="%">99.8%</div>
+                    <div class="stat-title">Terminowość Rozliczeń</div>
+                    <div class="stat-desc">Zero opóźnień i kar podatkowych od US</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-val="15" data-suffix=" min">15 min</div>
+                    <div class="stat-title">Średni Czas Odpowiedzi</div>
+                    <div class="stat-desc">Szybki kontakt z dedykowanym księgowym</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-val="100" data-suffix="%">100%</div>
+                    <div class="stat-title">Zgodność z KSeF 2026</div>
+                    <div class="stat-desc">Ustrukturyzowany obieg e-Faktur XML</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-val="10" data-suffix=" MLN PLN">10 MLN PLN</div>
+                    <div class="stat-title">Ubezpieczenie OC Biura</div>
+                    <div class="stat-desc">Pełna ochrona i odpowiedzialność prawna</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- USŁUGI BENTO GRID -->
+        <section class="services-section" id="uslugi">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Kompleksowa Obsługa Biznesu</span>
+                    <h2 class="section-title">Wszystko, czego potrzebuje Twoja firma</h2>
+                    <p class="section-desc">
+                        Zapomnij o segregatorach i niejasnych przepisach. Oferujemy elastyczne usługi dostosowane do skali Twojej działalności.
+                    </p>
+                </div>
+
+                <div class="bento-grid">
+                    <!-- Bento Item 1: Księgowość JDG & Spółek -->
+                    <div class="bento-card bento-large glass-card">
+                        <div class="bento-icon"><i data-lucide="book-open"></i></div>
+                        <div class="bento-tag">Bestseller</div>
+                        <h3>Pełna Księgowość & KPiR</h3>
+                        <p>Kompleksowe prowadzenie Księgi Przychodów i Rozchodów, Ryczałtu oraz Ksiąg Handlowych (Spółki z o.o., S.A.). Sporządzanie sprawozdań finansowych, CIT, PIT i deklaracji VAT.</p>
+                        <ul class="check-list">
+                            <li><i data-lucide="check-circle-2"></i> Prowadzenie rejestrów VAT i JPK_V7M/JPK_V7K</li>
+                            <li><i data-lucide="check-circle-2"></i> Rozliczenia ZUS właściciela i wspólników</li>
+                            <li><i data-lucide="check-circle-2"></i> Reprezentacja przed Urzędem Skarbowym i ZUS</li>
+                        </ul>
+                        <a href="#kalkulator" class="card-link">Sprawdź wycenę <i data-lucide="arrow-right"></i></a>
+                    </div>
+
+                    <!-- Bento Item 2: Integracja KSeF -->
+                    <div class="bento-card glass-card">
+                        <div class="bento-icon icon-neon"><i data-lucide="cpu"></i></div>
+                        <h3>Automatyzacja & KSeF 2026</h3>
+                        <p>Przygotujemy Twój system fakturowania do obowiązkowego Krajowego Systemu e-Faktur. Automatyczny pobór i wysyłka dokumentów.</p>
+                        <a href="#ksef" class="card-link">Zrób test KSeF <i data-lucide="arrow-right"></i></a>
+                    </div>
+
+                    <!-- Bento Item 3: Kadry i Płace -->
+                    <div class="bento-card glass-card">
+                        <div class="bento-icon icon-gold"><i data-lucide="users"></i></div>
+                        <h3>Kadry, Płace & HR</h3>
+                        <p>Obsługa umów o pracę, B2B, zlecenia i o dzieło. Listy płac, deklaracje PFRON, PPK oraz zgłoszenia pracowników do ZUS.</p>
+                        <a href="#kontakt" class="card-link">Zapytaj o kadry <i data-lucide="arrow-right"></i></a>
+                    </div>
+
+                    <!-- Bento Item 4: Doradztwo Podatkowe -->
+                    <div class="bento-card glass-card">
+                        <div class="bento-icon icon-cyan"><i data-lucide="lightbulb"></i></div>
+                        <h3>Doradztwo Podatkowe & IP Box</h3>
+                        <p>Optymalizacja podatkowa dla branży IT (IP Box 5%, Ryczałt 12%), restrukturyzacje, przekształcenia firm oraz opinie podatkowe.</p>
+                        <a href="#kontakt" class="card-link">Umów doradcę <i data-lucide="arrow-right"></i></a>
+                    </div>
+
+                    <!-- Bento Item 5: Wirtualne Biuro & Rejestracja -->
+                    <div class="bento-card bento-wide glass-card">
+                        <div class="bento-wide-header">
+                            <div class="bento-icon icon-cyan"><i data-lucide="building-2"></i></div>
+                            <div class="bento-wide-content">
+                                <h3>Zakładanie Firm & Wirtualny Adres</h3>
+                                <p>Pomagamy bezpłatnie założyć firmę lub spółkę przez portal S24/CEIDG. Oferujemy prestiżowy adres rejestracyjny w Warszawie, Krakowie i Wrocławiu wraz z obsługą korespondencji.</p>
+                            </div>
+                        </div>
+                        <div class="bento-actions">
+                            <span class="badge badge-accent"><i data-lucide="zap"></i> Rejestracja w 24h</span>
+                            <a href="#kontakt" class="btn btn-primary btn-sm">Załóż firmę z nami <i data-lucide="arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- INTERAKTYWNY KALKULATOR CENOWY -->
+        <section class="calculator-section" id="kalkulator">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Przejrzyste Zasady Rozliczeń</span>
+                    <h2 class="section-title">Interaktywny Kalkulator Usług Księgowych</h2>
+                    <p class="section-desc">Dostosuj parametry swojej firmy i sprawdź szacowany koszt miesięcznej obsługi księgowej bez ukrytych opłat.</p>
+                </div>
+
+                <div class="calculator-wrapper glass-card">
+                    <div class="calc-inputs">
+                        <!-- Typ Działalności -->
+                        <div class="calc-group">
+                            <label class="calc-label">Forma Prawna / Typ Rozliczenia</label>
+                            <div class="radio-tile-group">
+                                <label class="radio-tile-label">
+                                    <input type="radio" name="entityType" value="ryczalt" checked class="radio-tile-input">
+                                    <div class="radio-tile">
+                                        <i data-lucide="receipt"></i>
+                                        <span>Ryczałt</span>
+                                    </div>
+                                </label>
+                                <label class="radio-tile-label">
+                                    <input type="radio" name="entityType" value="kpir" class="radio-tile-input">
+                                    <div class="radio-tile">
+                                        <i data-lucide="file-text"></i>
+                                        <span>KPiR (Skala/Liniowy)</span>
+                                    </div>
+                                </label>
+                                <label class="radio-tile-label">
+                                    <input type="radio" name="entityType" value="spolka" class="radio-tile-input">
+                                    <div class="radio-tile">
+                                        <i data-lucide="building"></i>
+                                        <span>Spółka (Pełna Księgowość)</span>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Suwak: Liczba Dokumentów -->
+                        <div class="calc-group">
+                            <div class="calc-range-header">
+                                <label for="docs-range" class="calc-label">Liczba Dokumentów Księgowych / Miesiąc</label>
+                                <span class="range-val-badge" id="docs-val">15 dok.</span>
+                            </div>
+                            <input type="range" id="docs-range" min="1" max="150" value="15" step="1" class="custom-range">
+                            <div class="range-ticks">
+                                <span>1</span>
+                                <span>30</span>
+                                <span>70</span>
+                                <span>100</span>
+                                <span>150+</span>
+                            </div>
+                        </div>
+
+                        <!-- Suwak: Liczba Pracowników -->
+                        <div class="calc-group">
+                            <div class="calc-range-header">
+                                <label for="emp-range" class="calc-label">Liczba Pracowników / Zleceniobiorców</label>
+                                <span class="range-val-badge" id="emp-val">0 os.</span>
+                            </div>
+                            <input type="range" id="emp-range" min="0" max="25" value="0" step="1" class="custom-range">
+                            <div class="range-ticks">
+                                <span>0 (Brak)</span>
+                                <span>5</span>
+                                <span>10</span>
+                                <span>15</span>
+                                <span>25+</span>
+                            </div>
+                        </div>
+
+                        <!-- Opcje Dodatkowe -->
+                        <div class="calc-group">
+                            <label class="calc-label">Pakiety Dodatkowe</label>
+                            <div class="checkbox-options">
+                                <label class="checkbox-custom">
+                                    <input type="checkbox" id="opt-vat" checked>
+                                    <span class="checkmark"></span>
+                                    <span>Rejestr i Rozliczenia VAT / VAT-UE (+50 zł)</span>
+                                </label>
+                                <label class="checkbox-custom">
+                                    <input type="checkbox" id="opt-ksef" checked>
+                                    <span class="checkmark"></span>
+                                    <span>Bezpośredni Moduł KSeF 2026 (W cenie pakietu)</span>
+                                </label>
+                                <label class="checkbox-custom">
+                                    <input type="checkbox" id="opt-express">
+                                    <span class="checkmark"></span>
+                                    <span>Priorytetowy Księgowy Dedykowany (+100 zł)</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Podsumowanie Kalkulatora -->
+                    <div class="calc-summary-box">
+                        <div class="summary-badge">Szacowana Wycena Netto</div>
+                        <div class="price-display">
+                            <span class="price-currency">PLN</span>
+                            <span class="price-amount" id="total-price">199</span>
+                            <span class="price-period">/ m-c</span>
+                        </div>
+
+                        <div class="summary-details">
+                            <div class="summary-line">
+                                <span>Pakiet rekomendowany:</span>
+                                <strong id="recommended-plan">Nova Smart JDG</strong>
+                            </div>
+                            <div class="summary-line">
+                                <span>Dedykowany portal 24/7:</span>
+                                <span class="text-success"><i data-lucide="check"></i> W cenie</span>
+                            </div>
+                            <div class="summary-line">
+                                <span>Asysta przy kontroli skarbowej:</span>
+                                <span class="text-success"><i data-lucide="check"></i> Tak</span>
+                            </div>
+                        </div>
+
+                        <button class="btn btn-primary full-width btn-lg" id="btn-calc-apply">
+                            <i data-lucide="send"></i>
+                            <span>Zamów Tę Wycenę</span>
+                        </button>
+                        <p class="calc-disclaimer">* Podana cena jest szacunkową kwotą netto. Zapytaj o dedykowany rabat na start dla nowych firm.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- WERYFIKATOR GOTOWOŚCI KSEF -->
+        <section class="ksef-section" id="ksef">
+            <div class="container">
+                <div class="ksef-wrapper glass-card">
+                    <div class="ksef-header">
+                        <div class="badge badge-warning"><i data-lucide="alert-circle"></i> Obowiązek Legalny 2026</div>
+                        <h2>Sprawdź Czy Twoja Firma Jest Gotowa na KSeF</h2>
+                        <p>Krajowy System e-Faktur wdroży rewolucję w fakturowaniu. Wypełnij krótkie badanie (1 minuta) i otrzymaj bezpłatny raport z zaleceniami.</p>
+                    </div>
+
+                    <div class="quiz-container" id="quiz-container">
+                        <!-- Pytanie 1 -->
+                        <div class="quiz-step active" data-step="1">
+                            <div class="quiz-progress"><span style="width: 25%;"></span></div>
+                            <h3 class="quiz-question">1. Jakiego programu używasz obecnie do wystawiania faktur sprzedażowych?</h3>
+                            <div class="quiz-answers">
+                                <button class="quiz-opt" data-points="3">Program w chmurze (np. Fakturownia, inFakt, wfirma)</button>
+                                <button class="quiz-opt" data-points="2">Lokalny program na komputerze (np. Subiekt, Symfonia)</button>
+                                <button class="quiz-opt" data-points="1">Ręcznie (Excel / Word / Wzorce papierowe)</button>
+                            </div>
+                        </div>
+
+                        <!-- Pytanie 2 -->
+                        <div class="quiz-step" data-step="2">
+                            <div class="quiz-progress"><span style="width: 50%;"></span></div>
+                            <h3 class="quiz-question">2. Czy Twoja firma posiada aktywny Certyfikat KSeF lub profil zaufany do autoryzacji w US?</h3>
+                            <div class="quiz-answers">
+                                <button class="quiz-opt" data-points="3">Tak, mamy gotowe uprawnienia i podpis elektroniczny</button>
+                                <button class="quiz-opt" data-points="2">Mam profil zaufany, ale nie nadawałem uprawnień w KSeF</button>
+                                <button class="quiz-opt" data-points="1">Nie wiem / Nie posiadam jeszcze</button>
+                            </div>
+                        </div>
+
+                        <!-- Pytanie 3 -->
+                        <div class="quiz-step" data-step="3">
+                            <div class="quiz-progress"><span style="width: 75%;"></span></div>
+                            <h3 class="quiz-question">3. Jak przekazujesz dokumenty zakupowe do swojego obecnego biura księgowego?</h3>
+                            <div class="quiz-answers">
+                                <button class="quiz-opt" data-points="3">Elektronicznie (skany / aplikacja mobilna)</button>
+                                <button class="quiz-opt" data-points="2">Mieszanie (część w plikach PDF, część papier)</button>
+                                <button class="quiz-opt" data-points="1">Dostarczam papierowo w segregatorze pod koniec miesiąca</button>
+                            </div>
+                        </div>
+
+                        <!-- Pytanie 4 -->
+                        <div class="quiz-step" data-step="4">
+                            <div class="quiz-progress"><span style="width: 100%;"></span></div>
+                            <h3 class="quiz-question">4. Czy wystawiasz faktury głównie dla podmiotów gospodarczych (B2B) czy konsumentów (B2C)?</h3>
+                            <div class="quiz-answers">
+                                <button class="quiz-opt" data-points="3">Wyłącznie B2B (Sprzedaż dla firm z NIP — obowiązkowy KSeF)</button>
+                                <button class="quiz-opt" data-points="2">Transakcje Mieszane (Zarówno B2B, jak i konsumenci B2C)</button>
+                                <button class="quiz-opt" data-points="1">Głównie B2C (Osoby fizyczne nieprowadzące działalności — zwolnienie z KSeF)</button>
+                            </div>
+                        </div>
+
+                        <!-- Wynik Quizu -->
+                        <div class="quiz-result" id="quiz-result" style="display: none;">
+                            <div class="result-icon" id="result-icon"><i data-lucide="check-circle"></i></div>
+                            <h3 id="result-title">Wynik Analizy KSeF</h3>
+                            <p id="result-desc">Ładowanie rekomendacji...</p>
+                            <div class="result-badge-box" id="result-badge-box"></div>
+                            
+                            <div class="quiz-result-actions">
+                                <a href="#kontakt" class="btn btn-primary">
+                                    <i data-lucide="shield-check"></i>
+                                    <span>Zamów Wdrożenie KSeF z Nova</span>
+                                </a>
+                                <button class="btn btn-outline" id="btn-quiz-reset">Powtórz Test</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TERMINARZ PODATKOWY 2026 -->
+        <section class="calendar-section" id="kalendarz">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Zawsze na Czas</span>
+                    <h2 class="section-title">Interaktywny Kalendarz Podatkowy</h2>
+                    <p class="section-desc">Z nami nie przegapisz żadnego terminu rozliczeniowego. Śledź nadchodzące płatności w czasie rzeczywistym.</p>
+                </div>
+
+                <div class="grid-calendar">
+                    <!-- Event 1: ZUS -->
+                    <div class="cal-card glass-card">
+                        <div class="cal-header">
+                            <span class="cal-tag tag-zus">ZUS Składki</span>
+                            <span class="cal-day">20</span>
+                            <span class="cal-month">Każdego Miesiąca</span>
+                        </div>
+                        <div class="cal-body">
+                            <h4>Płatność Składek ZUS za Właściciela i Pracowników</h4>
+                            <p>Termin opłacenia składek społecznych i zdrowotnych za ubiegły miesiąc (do 20. dnia dla JDG/wspólników oraz do 15. dnia dla Spółek z o.o.).</p>
+                        </div>
+                        <div class="cal-footer">
+                            <div class="countdown" data-deadline-day="20">
+                                <span>Pozostało: </span><strong class="days-left">-- dni</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Event 2: PIT / CIT -->
+                    <div class="cal-card glass-card">
+                        <div class="cal-header">
+                            <span class="cal-tag tag-pit">PIT & CIT</span>
+                            <span class="cal-day">20</span>
+                            <span class="cal-month">Każdego Miesiąca</span>
+                        </div>
+                        <div class="cal-body">
+                            <h4>Zaliczki na Podatek Dochodowy (PIT-5, PIT-4R, CIT-8)</h4>
+                            <p>Wpłata zaliczki na podatek dochodowy od osób fizycznych (KPiR/Ryczałt/Pracownicy) oraz zaliczki CIT za poprzedni okres.</p>
+                        </div>
+                        <div class="cal-footer">
+                            <div class="countdown" data-deadline-day="20">
+                                <span>Pozostało: </span><strong class="days-left">-- dni</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Event 3: VAT & JPK_V7 -->
+                    <div class="cal-card glass-card">
+                        <div class="cal-header">
+                            <span class="cal-tag tag-vat">VAT & JPK_V7</span>
+                            <span class="cal-day">25</span>
+                            <span class="cal-month">Każdego Miesiąca</span>
+                        </div>
+                        <div class="cal-body">
+                            <h4>Przesłanie Pliku JPK_V7M/K i Wpłata Podatku VAT</h4>
+                            <p>Termin złożenia ustrukturyzowanej deklaracji JPK_V7 (część ewidencyjna i deklaracyjna) oraz opłacenie podatku VAT.</p>
+                        </div>
+                        <div class="cal-footer">
+                            <div class="countdown" data-deadline-day="25">
+                                <span>Pozostało: </span><strong class="days-left">-- dni</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- O NAS / EKOSYSTEM TECH -->
+        <section class="about-section" id="o-nas">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Technologia + Doświadczenie</span>
+                    <h2 class="section-title">Dlaczego Nowoczesne Firmy Wybierają Nova?</h2>
+                    <p class="section-desc">
+                        Odchodzimy od przestarzałego modelu biura rachunkowego. Stawiamy na przejrzystość, automatyzację i stały kontakt z księgowym.
+                    </p>
+                </div>
+
+                <!-- Trzy Karty O Nas Obok Siebie -->
+                <div class="about-cards-grid">
+                    <div class="about-card glass-card">
+                        <div class="feat-icon"><i data-lucide="smartphone"></i></div>
+                        <h4>Aplikacja Mobilna & Portal 24/7</h4>
+                        <p>Wysyłaj zdjęcia faktur telefonem w 3 sekundy. Twój księgowy ma do nich natychmiastowy dostęp, a Ty widzisz kwoty podatków w czasie rzeczywistym.</p>
+                    </div>
+
+                    <div class="about-card glass-card">
+                        <div class="feat-icon icon-gold"><i data-lucide="user-check"></i></div>
+                        <h4>Dedykowany Księgowy</h4>
+                        <p>Nie rozmawiasz z anonimową infolinią. Masz bezpośredni numer telefonu oraz adres e-mail do swojego opiekuna księgowego z imienia i nazwiska.</p>
+                    </div>
+
+                    <div class="about-card glass-card">
+                        <div class="feat-icon icon-cyan"><i data-lucide="shield-alert"></i></div>
+                        <h4>100% Gwarancji OC 10 MLN PLN</h4>
+                        <p>Posiadamy ubezpieczenie OC biura rachunkowego na kwotę 10 000 000 PLN. Przejmujemy pełną odpowiedzialność za wyliczenia przed Urzędem Skarbowym.</p>
+                    </div>
+                </div>
+
+                <!-- Podgląd Portalu Klienta -->
+                <div class="about-portal-row">
+                    <div class="bento-card glass-card visual-portal-preview">
+                        <div class="portal-header">
+                            <i data-lucide="layout-dashboard"></i>
+                            <span>Podgląd Cyfrowego Portalu Klienta Nova Cloud</span>
+                        </div>
+                        <div class="portal-body">
+                            <div class="widget-row">
+                                <div class="widget">
+                                    <span>Twój PIT do zapłaty</span>
+                                    <strong>1 240,00 zł</strong>
+                                    <small class="text-success"><i data-lucide="clock"></i> Termin: 20 dnia m-ca</small>
+                                </div>
+                                <div class="widget">
+                                    <span>ZUS Składka ZDROW</span>
+                                    <strong>419,00 zł</strong>
+                                    <small class="text-success"><i data-lucide="check"></i> Opłacono</small>
+                                </div>
+                            </div>
+                            <div class="upload-dropzone">
+                                <i data-lucide="upload-cloud"></i>
+                                <span>Przeciągnij fakturę PDF lub skan z telefonu</span>
+                                <button class="btn btn-sm btn-glass">Dodaj Dokument</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- OPINIE KLIENTÓW -->
+        <section class="testimonials-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Opinie Przedsiębiorców</span>
+                    <h2 class="section-title">Co mówią o nas nasi Klienci?</h2>
+                </div>
+
+                <div class="testimonials-grid">
+                    <div class="testimonial-card glass-card">
+                        <div class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+                        <p class="testi-text">"Przejście do Nova Tax to była najlepsza decyzja dla mojego Software House'u. Pomogli mi wdrożyć IP Box 5% oraz uporządkowali kwestie umów B2B z programistami. Przejrzysta aplikacja do faktur działa świetnie."</p>
+                        <div class="testi-author">
+                            <div class="author-avatar">MW</div>
+                            <div class="author-info">
+                                <strong>Michał Wiśniewski</strong>
+                                <span>CEO w DevNexus Sp. z o.o.</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card glass-card">
+                        <div class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+                        <p class="testi-text">"W poprzednim biurze czekałam na e-mail po 3 dni. W Nova mój dedykowany księgowy odpowiada w 15 minut. Zrobiliśmy też pełny test KSeF i wiem, że od 2026 roku nie zaskoczy mnie żaden przepis."</p>
+                        <div class="testi-author">
+                            <div class="author-avatar">AM</div>
+                            <div class="author-info">
+                                <strong>Anna Mazur</strong>
+                                <span>Właścicielka Agencji Creative Flow</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card glass-card">
+                        <div class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+                        <p class="testi-text">"Prowadzę sklep e-commerce z dużą liczbą małych transakcji. Integracja API z naszym systemem sprzedaży pozwoliła zaoszczędzić kilkanaście godzin ręcznego wprowadzania faktur miesięcznie."</p>
+                        <div class="testi-author">
+                            <div class="author-avatar">TK</div>
+                            <div class="author-info">
+                                <strong>Tomasz Kowalczyk</strong>
+                                <span>Właściciel E-Shop EcoMarket</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ ACCORDION -->
+        <section class="faq-section" id="faq">
+            <div class="container small-container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Często Zadawane Pytania</span>
+                    <h2 class="section-title">Masz wątpliwości? Odpowiadamy</h2>
+                </div>
+
+                <div class="faq-accordion">
+                    <div class="faq-item">
+                        <button class="faq-trigger">
+                            <span>Jak wygląda przeniesienie księgowości z innego biura do Nova?</span>
+                            <i data-lucide="chevron-down" class="faq-icon"></i>
+                        </button>
+                        <div class="faq-content">
+                            <p>Przeniesienie księgowości jest w 100% bezpłatne i zajmujemy się nim kompleksowo. Kontaktujemy się z Twoim poprzednim biurem, odbieramy dokumentację i zgłaszamy zmianę w Urzędzie Skarbowym (NIP-8/CEIDG).</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-trigger">
+                            <span>Czy muszę dowozić papierowe dokumenty do Państwa biura?</span>
+                            <i data-lucide="chevron-down" class="faq-icon"></i>
+                        </button>
+                        <div class="faq-content">
+                            <p>Nie! Jesteśmy biurem w pełni cyfrowym. Wystarczy, że zrobisz zdjęcie faktury w naszej aplikacji lub wgrasz pliki PDF do dedykowanego portalu klienta. Oryginały zostają u Ciebie.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-trigger">
+                            <span>Czy pomagają Państwo przy zakładaniu nowej firmy?</span>
+                            <i data-lucide="chevron-down" class="faq-icon"></i>
+                        </button>
+                        <div class="faq-content">
+                            <p>Tak, pomagamy bezpłatnie założyć Jednoosobową Działalność Gospodarczą (JDG) lub Spółkę z o.o. Doradzimy w wyborze najkorzystniejszej formy opodatkowania (Ryczałt, Skala, Liniowy) oraz kody PKD.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-trigger">
+                            <span>Czy posiadacie ubezpieczenie OC?</span>
+                            <i data-lucide="chevron-down" class="faq-icon"></i>
+                        </button>
+                        <div class="faq-content">
+                            <p>Tak, posiadamy rozszerzone ubezpieczenie OC biura rachunkowego oraz doradztwa podatkowego na kwotę 10 mln PLN w PZU, co gwarantuje pełne bezpieczeństwo Twojej firmy.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEKCJA KONTAKTOWA -->
+        <section class="contact-section" id="kontakt">
+            <div class="container">
+                <div class="contact-wrapper glass-card grid-contact">
+                    <div class="contact-info">
+                        <span class="section-subtitle">Porozmawiajmy o Twoim Biznesie</span>
+                        <h2>Umów Bezpłatną Konsultację Podatkową</h2>
+                        <p>Zostaw kontakt lub zadzwoń. Przeanalizujemy Twoje rozliczenia i przedstawimy propozycję optymalizacji kosztów.</p>
+
+                        <div class="contact-details">
+                            <div class="c-detail">
+                                <div class="c-icon"><i data-lucide="phone"></i></div>
+                                <div>
+                                    <span>Infolinia dla Klientów</span>
+                                    <strong>+48 22 123 45 67</strong>
+                                </div>
+                            </div>
+
+                            <div class="c-detail">
+                                <div class="c-icon"><i data-lucide="mail"></i></div>
+                                <div>
+                                    <span>Napisz do nas</span>
+                                    <strong>kontakt@novatax.pl</strong>
+                                </div>
+                            </div>
+
+                            <div class="c-detail">
+                                <div class="c-icon"><i data-lucide="map-pin"></i></div>
+                                <div>
+                                    <span>Główny Adres Biura</span>
+                                    <strong>ul. Aleje Jerozolimskie 180, 02-486 Warszawa</strong>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="office-hours">
+                            <i data-lucide="clock"></i>
+                            <span>Godziny otwarcia: Poniedziałek – Piątek 8:00 – 18:00</span>
+                        </div>
+                    </div>
+
+                    <!-- Formularz Kontaktowy -->
+                    <form class="contact-form" id="contact-form">
+                        <h3>Wyślij Zapytanie</h3>
+                        
+                        <div class="form-group">
+                            <label for="form-name">Imię i Nazwisko / Nazwa Firmy</label>
+                            <input type="text" id="form-name" required placeholder="np. Jan Kowalski" class="form-control" oninvalid="this.setCustomValidity('Proszę wypełnić to pole.')" oninput="this.setCustomValidity('')">
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="form-email">Adres E-mail</label>
+                                <input type="email" id="form-email" required placeholder="jan@firma.pl" class="form-control" oninvalid="if(this.validity.valueMissing){this.setCustomValidity('Proszę wypełnić to pole.')}else if(this.validity.typeMismatch){this.setCustomValidity('Proszę podać poprawny adres e-mail (np. jan@firma.pl).')}" oninput="this.setCustomValidity('')">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-phone">Numer Telefonu</label>
+                                <input type="tel" id="form-phone" required placeholder="+48 600 000 000" class="form-control" oninvalid="this.setCustomValidity('Proszę podać numer telefonu.')" oninput="this.setCustomValidity('')">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="form-service">Interesująca Usługa</label>
+                            <select id="form-service" class="form-control">
+                                <option value="jdg">Księgowość JDG / Ryczałt / KPiR</option>
+                                <option value="spolka">Pełna Księgowość Spółki z o.o.</option>
+                                <option value="ksef">Wdrożenie KSeF 2026</option>
+                                <option value="kadry">Kadry i Płace</option>
+                                <option value="doradztwo">Jednorazowa Konsultacja Podatkowa</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="form-message">Treść Wiadomości (Opcjonalnie)</label>
+                            <textarea id="form-message" rows="4" placeholder="Opisz skrótowo sytuację swojej firmy..." class="form-control"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-lg full-width">
+                            <i data-lucide="send"></i>
+                            <span>Wyślij Wiadomość</span>
+                        </button>
+                        
+                        <span class="privacy-note"><i data-lucide="lock"></i> Twoje dane są bezpieczne (Zgodność z RODO).</span>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="brand-logo">
+                    <div class="logo-icon"><i data-lucide="shield-check"></i></div>
+                    <div class="logo-text">
+                        <span class="logo-main">NOVA</span>
+                        <span class="logo-sub">TAX & ACCOUNTING</span>
+                    </div>
+                </a>
+                <p>Certyfikowane biuro rachunkowe i doradztwo podatkowe nowej generacji. Lider cyfryzacji procesów księgowych w Polsce.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Usługi</h4>
+                <ul>
+                    <li><a href="#uslugi">Księgowość JDG</a></li>
+                    <li><a href="#uslugi">Pełne Księgi Spółek</a></li>
+                    <li><a href="#uslugi">Kadry i Płace</a></li>
+                    <li><a href="#uslugi">Wdrożenia KSeF</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Narzędzia</h4>
+                <ul>
+                    <li><a href="#kalkulator">Kalkulator Księgowy</a></li>
+                    <li><a href="#ksef">Test Gotowości KSeF</a></li>
+                    <li><a href="#kalendarz">Terminarz ZUS / VAT</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Informacje Prawne</h4>
+                <ul>
+                    <li><a href="#polityka-prywatnosci" id="open-privacy" onclick="openPrivacyModal(event)">Polityka Prywatności & RODO</a></li>
+                    <li><a href="#regulamin" id="open-terms" onclick="openTermsModal(event)">Regulamin Serwisu</a></li>
+                    <li><span>KRS: 0000123456</span></li>
+                    <li><span>NIP: 5213456789</span></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container bottom-flex">
+                <p>© 2026 Nova Tax & Accounting Sp. z o.o. Wszelkie prawa zastrzeżone. <a href="#polityka-prywatnosci" id="link-privacy-footer" onclick="openPrivacyModal(event)" style="text-decoration: underline;">Polityka Prywatności</a> | <a href="#regulamin" id="link-terms-footer" onclick="openTermsModal(event)" style="text-decoration: underline;">Regulamin</a></p>
+                <div class="social-links">
+                    <a href="#" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+                    <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+                    <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL POTWIERDZENIA WYSYŁKI FORMULARZA -->
+    <div class="modal-backdrop" id="modal-backdrop">
+        <div class="modal-card glass-card text-center">
+            <div class="modal-icon"><i data-lucide="check-circle-2"></i></div>
+            <h3>Wiadomość Została Wysłana!</h3>
+            <p>Dziękujemy za kontakt z Nova Tax & Accounting. Nasz dedykowany doradca skontaktuje się z Tobą w ciągu maksymalnie 15 minut.</p>
+            <button class="btn btn-primary" id="modal-close-btn">Rozumiem</button>
+        </div>
+    </div>
+
+    <!-- MODAL: POLITYKA PRYWATNOŚCI & RODO -->
+    <div class="modal-backdrop legal-modal-backdrop" id="modal-privacy">
+        <div class="legal-modal-card glass-card">
+            <div class="legal-modal-header">
+                <h3><i data-lucide="shield-check"></i> Polityka Prywatności i Plików Cookies (RODO)</h3>
+                <button class="legal-close-btn" id="privacy-close-btn" onclick="closeLegalModal('modal-privacy')" aria-label="Zamknij"><i data-lucide="x"></i></button>
+            </div>
+            <div class="legal-modal-body">
+                <p class="legal-update-date"><strong>Data ostatniej aktualizacji:</strong> 30 lipca 2026 r. (Zgodność z RODO oraz Ustawą Prawo Komunikacji Elektronicznej).</p>
+                
+                <h4>1. Administrator Danych Osobowych (ADO)</h4>
+                <p>Administratorem Twoich danych osobowych jest <strong>Nova Tax & Accounting Sp. z o.o.</strong> z siedzibą w Warszawie przy ul. Aleje Jerozolimskie 180, 02-486 Warszawa, wpisana do Rejestru Przedsiębiorców KRS pod numerem 0000123456, NIP: 5213456789, REGON: 142090000.</p>
+                <p>W sprawach związanych z ochroną danych osobowych możesz skontaktować się z naszym Inspektorem Ochrony Danych pod adresem e-mail: <strong>iod@novatax.pl</strong> lub pisemnie na adres siedziby Spółki.</p>
+
+                <h4>2. Cele i Podstawy Prawne Przetwarzania Danych</h4>
+                <p>Dane osobowe zbierane za pośrednictwem serwisu są przetwarzane w następujących celach:</p>
+                <ul>
+                    <li><strong>Obsługa zapytań z formularza kontaktowego oraz kalkulatora usług:</strong> na podstawie Art. 6 ust. 1 lit. b RODO (działania dążące do zawarcia umowy) oraz lit. f RODO (prawnie uzasadniony interes Administratora).</li>
+                    <li><strong>Weryfikacja gotowości KSeF i generowanie raportu:</strong> na podstawie Art. 6 ust. 1 lit. f RODO (udostępnienie narzędzi doradczych).</li>
+                    <li><strong>Realizacja obowiązków podatkowo-księgowych i prawnych:</strong> na podstawie Art. 6 ust. 1 lit. c RODO (w przypadku zawarcia umowy o obsługę księgową).</li>
+                    <li><strong>Marketing bezpośredni usług własnych:</strong> na podstawie Art. 6 ust. 1 lit. f RODO oraz wyrażonej zgody (Art. 6 ust. 1 lit. a RODO).</li>
+                </ul>
+
+                <h4>3. Prawa Osoby, Której Dane Dotyczą</h4>
+                <p>Zgodnie z przepisami RODO przysługuje Ci prawo do:</p>
+                <ul>
+                    <li>Dostępu do treści swoich danych oraz otrzymania ich kopii (Art. 15 RODO).</li>
+                    <li>Sprostowania (poprawiania) nieprawidłowych danych (Art. 16 RODO).</li>
+                    <li>Usunięcia danych („prawo do bycia zapomnianym” - Art. 17 RODO).</li>
+                    <li>Ograniczenia przetwarzania danych (Art. 18 RODO).</li>
+                    <li>Przenoszenia danych do innego administratora (Art. 20 RODO).</li>
+                    <li>Wniesienia sprzeciwu wobec przetwarzania danych (Art. 21 RODO).</li>
+                    <li>Prawo wniesienia skargi do organu nadzorczego: Prezes Urzędu Ochrony Danych Osobowych (PUODO), ul. Stawki 2, 00-193 Warszawa.</li>
+                </ul>
+
+                <h4>4. Polityka Plików Cookies (Ciasteczka)</h4>
+                <p>Serwis wykorzystuje pliki cookies (małe pliki tekstowe) zapisywane w urządzeniu końcowym Użytkownika. Stosujemy pliki cookies:</p>
+                <ul>
+                    <li><strong>Niezbędne:</strong> umożliwiające prawidłowe działanie strony, zapamiętywanie wybranego motywu (Dark/Light mode) oraz sesji kalkulatora.</li>
+                    <li><strong>Analityczne:</strong> pomagające zrozumieć sposób korzystania ze strony w celu optymalizacji jej wydajności.</li>
+                </ul>
+                <p>Użytkownik może w każdej chwili zmienić ustawienia dotyczące plików cookies w swojej przeglądarce internetowej.</p>
+            </div>
+            <div class="legal-modal-footer">
+                <button class="btn btn-primary" id="privacy-accept-btn" onclick="closeLegalModal('modal-privacy')">Rozumiem i Akceptuję</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL: REGULAMIN SERWISU -->
+    <div class="modal-backdrop legal-modal-backdrop" id="modal-terms">
+        <div class="legal-modal-card glass-card">
+            <div class="legal-modal-header">
+                <h3><i data-lucide="file-text"></i> Regulamin Świadczenia Usług Drogą Elektroniczną</h3>
+                <button class="legal-close-btn" id="terms-close-btn" onclick="closeLegalModal('modal-terms')" aria-label="Zamknij"><i data-lucide="x"></i></button>
+            </div>
+            <div class="legal-modal-body">
+                <p class="legal-update-date"><strong>Data wydania regulaminu:</strong> 30 lipca 2026 r. (Zgodnie z Ustawą o świadczeniu usług drogą elektroniczną oraz Prawem Konsumenckim).</p>
+
+                <h4>§ 1. Postanowienia Ogólne</h4>
+                <p>1. Niniejszy Regulamin określa zasady korzystania z serwisu internetowego Nova Tax & Accounting, dostępnego pod adresem strony internetowej.</p>
+                <p>2. Właścicielem i operatorem Serwisu jest <strong>Nova Tax & Accounting Sp. z o.o.</strong> z siedzibą w Warszawie przy ul. Aleje Jerozolimskie 180, KRS: 0000123456, NIP: 5213456789.</p>
+
+                <h4>§ 2. Rodzaje i Zakres Usług Świadczonych Drogą Elektroniczną</h4>
+                <p>Usługodawca świadczy za pośrednictwem Serwisu nieodpłatne usługi cyfrowe polegające na:</p>
+                <ul>
+                    <li>Udostępnianiu interaktywnego Kalkulatora Usług Księgowych generującego szacunkową wycenę abonamentu.</li>
+                    <li>Udostępnianiu Weryfikatora Gotowości KSeF pozwalającego na bezpłatny audyt procedur fakturowania ustrukturyzowanego.</li>
+                    <li>Udostępnianiu Kalendarza Podatkowego z odliczaniem czasu do terminów ZUS, PIT, CIT i VAT.</li>
+                    <li>Umożliwieniu wysłania wiadomości przez Formularz Kontaktowy.</li>
+                </ul>
+
+                <h4>§ 3. Warunki Techniczne i Zakaz Treści Bezprawnych</h4>
+                <p>1. Do korzystania z Serwisu wymagane jest urządzenie podłączone do sieci Internet z aktualną przeglądarką internetową obsługującą JavaScript oraz pliki cookies.</p>
+                <p>2. Zakazane jest dostarczanie przez Użytkownika treści o charakterze bezprawnym, obraźliwym lub zakłócających pracę serwera Nova Tax & Accounting.</p>
+
+                <h4>§ 4. Tryb Postępowania Reklamacyjnego</h4>
+                <p>1. Reklamacje dotyczące funkcjonowania Serwisu lub usług elektronicznych można zgłaszać drogą e-mailową na adres: <strong>reklamacje@novatax.pl</strong>.</p>
+                <p>2. Usługodawca rozpatruje reklamację w terminie <strong>14 dni</strong> od daty jej otrzymania i przesyła odpowiedź na podany adres e-mail Użytkownika.</p>
+
+                <h4>§ 5. Postanowienia Końcowe</h4>
+                <p>Wyliczenia kalkulatora internetowego stanowią zaproszenie do zawarcia umowy w rozumieniu Art. 71 Kodeksu Cywilnego i nie stanowią wiążącej oferty handlowej. Ostateczna cena obsługi księgowej jest doprecyzowywana w dedykowanej umowie cywilnoprawnej.</p>
+            </div>
+            <div class="legal-modal-footer">
+                <button class="btn btn-primary" id="terms-accept-btn" onclick="closeLegalModal('modal-terms')">Akceptuję Regulamin</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Natychmiastowe funkcje obsługi okien modalnych RODO i Regulaminu
+        function openPrivacyModal(e) {
+            if (e && e.preventDefault) e.preventDefault();
+            var m = document.getElementById('modal-privacy');
+            if (m) {
+                m.classList.add('open');
+                document.body.style.overflow = 'hidden';
+            }
+            return false;
+        }
+
+        function openTermsModal(e) {
+            if (e && e.preventDefault) e.preventDefault();
+            var m = document.getElementById('modal-terms');
+            if (m) {
+                m.classList.add('open');
+                document.body.style.overflow = 'hidden';
+            }
+            return false;
+        }
+
+        function closeLegalModal(id) {
+            var m = typeof id === 'string' ? document.getElementById(id) : id;
+            if (m) {
+                m.classList.remove('open');
+                document.body.style.overflow = '';
+            }
+        }
+    </script>
+    <script src="app.js?v=20260730_v3"></script>
+    <script>
+        // Inicjalizacja ikon Lucide
+        lucide.createIcons();
+    </script>
+</body>
+</html>
